@@ -180,6 +180,8 @@ function SectionDivider({ flip }) {
 
 function App() {
   useEffect(() => {
+    window.scrollTo(0, 0)
+
     document.querySelectorAll('a[href^="#"]').forEach((a) => {
       a.addEventListener('click', (e) => {
         e.preventDefault()

@@ -90,43 +90,6 @@ export default function About() {
       <div className="container">
         <div className="about-grid">
           <div className="about-image-col">
-            <div className="about-img-wrap" ref={vcardImgRef}>
-              <img src={visitingImg} alt="Secure Eye CCTV - Visiting Card" />
-              <div className="about-img-border" />
-            </div>
-
-            <div className="about-highlights" ref={highlightRef}>
-              {highlights.map((h, i) => (
-                <div className="about-highlight" key={i}>
-                  <span className="about-hl-icon">{h.icon}</span>
-                  <div className="about-hl-content">
-                    <span className="about-hl-count">{h.count}</span>
-                    <span className="about-hl-text">{h.text}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="about-info-card" ref={infoCardRef}>
-              <div className="about-info-header">
-                <span className="about-info-icon">👤</span>
-                <span className="about-info-name">M. Muzzammil</span>
-              </div>
-              <div className="about-info-details">
-                {contactInfo.map((item, i) => (
-                  <div className="about-info-row" key={i}>
-                    <span className="about-info-row-icon">{item.icon}</span>
-                    <div>
-                      <span className="about-info-row-label">{item.label}</span>
-                      <span className="about-info-row-value">{item.value}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="about-content" ref={contentRef}>
             <span className="pill sub-heading">About Me</span>
             <div className="about-title-row" ref={titleRef}>
               <div className="about-profile-wrap" ref={profileRef}>
@@ -176,6 +139,43 @@ export default function About() {
               <a href="#services" className="btn about-outline-btn">
                 View My Services
               </a>
+            </div>
+          </div>
+
+          <div className="about-content" ref={contentRef}>
+            <div className="about-img-wrap" ref={vcardImgRef}>
+              <img src={visitingImg} alt="Secure Eye CCTV - Visiting Card" />
+              <div className="about-img-border" />
+            </div>
+
+            <div className="about-highlights" ref={highlightRef}>
+              {highlights.map((h, i) => (
+                <div className="about-highlight" key={i}>
+                  <span className="about-hl-icon">{h.icon}</span>
+                  <div className="about-hl-content">
+                    <span className="about-hl-count">{h.count}</span>
+                    <span className="about-hl-text">{h.text}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="about-info-card" ref={infoCardRef}>
+              <div className="about-info-header">
+                <span className="about-info-icon">👤</span>
+                <span className="about-info-name">M. Muzzammil</span>
+              </div>
+              <div className="about-info-details">
+                {contactInfo.map((item, i) => (
+                  <div className="about-info-row" key={i}>
+                    <span className="about-info-row-icon">{item.icon}</span>
+                    <div>
+                      <span className="about-info-row-label">{item.label}</span>
+                      <span className="about-info-row-value">{item.value}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>

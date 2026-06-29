@@ -77,7 +77,7 @@ export default function Navbar() {
           </span>
         </a>
 
-        <ul className="nav-links">
+        <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
           {links.map((link, i) => (
             <li key={i} ref={(el) => (linksRef.current[i] = el)}>
               <a

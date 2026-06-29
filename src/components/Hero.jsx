@@ -60,17 +60,17 @@ export default function Hero() {
 
       <div className="hero-content container">
         <div className="hero-tagline-wrap">
-          <span className="hero-tagline" ref={taglineRef}>🔒 Secure Eye CCTV Camera</span>
+          <span className="hero-tagline" ref={taglineRef}>🔒 Karachi's Trusted Security Partner</span>
         </div>
 
         <h1 className="hero-heading" ref={titleRef}>
-          Your Safety,<br />
-          <span className="text-accent gradient-text">Our Priority</span>
+          Smarter Security,<br />
+          <span className="text-accent gradient-text">Total Peace of Mind</span>
         </h1>
 
         <p className="hero-subtitle" ref={subtitleRef}>
-          Professional CCTV installation, repair, maintenance & AI smart detection
-          across Karachi — keeping your property safe 24/7.
+          Professional <strong>CCTV installation</strong>, <strong>repair</strong>, <strong>maintenance</strong> & <strong>AI-powered smart detection</strong> — 
+          protecting your home and business across Karachi, 24/7.
         </p>
 
         <div className="hero-cta" ref={ctaRef}>
